@@ -4,6 +4,7 @@ EMPIRES OF CONQUEST　マルチのやり方（2〜4人）
 ■ はじめに
 ・全員が同じ版のゲームを使ってください。版が違うと対戦できません。
 ・つながるのは、ブラウザ版どうし、または Windows版どうしです。
+・ブラウザ版はここで遊べます： https://benkyou-no-app.github.io/empires-of-conquest/
 ・スマホは横向きにして遊びます。
 
 ■ 部屋を作る人
